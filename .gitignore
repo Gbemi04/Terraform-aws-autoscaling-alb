@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+
+# Variables
+terraform.tfvars
+*.tfvars
+
+# Sensitive files
+*.pem
+*.key
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Images and screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
